@@ -20,8 +20,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin</div>
-                                <div class="date">4 Dec 2026</div>
+                                <div class="title">OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing</div>
+                                <div class="date">5 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -29,26 +29,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers</div>
-                                <div class="date">4 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data</div>
-                                <div class="date">4 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway</div>
-                                <div class="date">4 Dec 2026</div>
+                                <div class="title">FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure</div>
+                                <div class="date">5 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -57,7 +39,7 @@
                             </svg>
                             <div class="infos">
                                 <div class="title">Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns</div>
-                                <div class="date">4 Dec 2026</div>
+                                <div class="date">5 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -65,8 +47,26 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets</div>
-                                <div class="date">4 Dec 2026</div>
+                                <div class="title">The State of Cybersecurity in the Age of AI</div>
+                                <div class="date">5 Dec 2026</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks</div>
+                                <div class="date">5 Dec 2026</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months</div>
+                                <div class="date">5 Dec 2026</div>
                             </div>
                         </div>
                     </section>
