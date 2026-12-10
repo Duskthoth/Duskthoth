@@ -20,8 +20,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">The Hacker's Toolkit Is Already on Your Endpoints — This Webinar Shows How to Spot It</div>
+                                <div class="date">10 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -29,8 +29,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">Hackers Turn OpenCode AI Coding Agent Into an Attack Tool Using Fake CAPTCHAs</div>
+                                <div class="date">10 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -38,8 +38,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">Apache Patches Critical HTTP/2 Flaw That Could Allow RCE on Servers Using Reverse DNS Lookups</div>
+                                <div class="date">10 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -47,8 +47,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Ivanti, SAP, and WatchGuard Patch Critical Flaws, Including Three CVSS 10.0 Bugs Requiring No Login</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw</div>
+                                <div class="date">10 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -56,8 +56,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography</div>
-                                <div class="date">9 Dec 2026</div>
+                                <div class="title">F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability</div>
+                                <div class="date">10 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -65,8 +65,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">531 Websites Try to Trick AI Coding Agents Into Handing Over Entire Git Repositories</div>
-                                <div class="date">8 Dec 2026</div>
+                                <div class="title">Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access </div>
+                                <div class="date">10 Dec 2026</div>
                             </div>
                         </div>
                     </section>
