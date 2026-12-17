@@ -20,7 +20,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data</div>
+                                <div class="title">New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions</div>
                                 <div class="date">16 Dec 2026</div>
                             </div>
                         </div>
@@ -29,7 +29,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">24-Year-Old Oracle24Shell Database Flaw Lets Attackers Run Server Commands Without a Login</div>
+                                <div class="title">Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls</div>
                                 <div class="date">16 Dec 2026</div>
                             </div>
                         </div>
@@ -38,7 +38,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">CISA Flags Critical VMware vCenter and ONLYOFFICE Flaws Exploited in Real-World Attacks</div>
+                                <div class="title">Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself</div>
                                 <div class="date">16 Dec 2026</div>
                             </div>
                         </div>
@@ -47,8 +47,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Bex Supply Chain Attack Dumps Production Secrets Into Public GitHub Actions Logs</div>
-                                <div class="date">15 Dec 2026</div>
+                                <div class="title">Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens</div>
+                                <div class="date">16 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -56,8 +56,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Flawed Signatures Let Researchers Recover 678 Bitcoin Taproot Private Keys That Held 103 BTC</div>
-                                <div class="date">15 Dec 2026</div>
+                                <div class="title">New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection</div>
+                                <div class="date">16 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -65,8 +65,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Apple iOS 27.3 Brings Back iCloud Private Relay Bug Exposing Real IP Addresses</div>
-                                <div class="date">15 Dec 2026</div>
+                                <div class="title">Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key</div>
+                                <div class="date">16 Dec 2026</div>
                             </div>
                         </div>
                     </section>
