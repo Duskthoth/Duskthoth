@@ -20,7 +20,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks</div>
+                                <div class="title">Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes</div>
                                 <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
@@ -29,7 +29,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title"> Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign</div>
+                                <div class="title">New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA</div>
                                 <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
@@ -38,7 +38,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants</div>
+                                <div class="title">Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials</div>
                                 <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
@@ -47,8 +47,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365</div>
-                                <div class="date">21 Dec 2026</div>
+                                <div class="title">Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities</div>
+                                <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -56,8 +56,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member</div>
-                                <div class="date">21 Dec 2026</div>
+                                <div class="title">Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym</div>
+                                <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -65,8 +65,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages</div>
-                                <div class="date">21 Dec 2026</div>
+                                <div class="title">OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access</div>
+                                <div class="date">22 Dec 2026</div>
                             </div>
                         </div>
                     </section>
