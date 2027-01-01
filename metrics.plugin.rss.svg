@@ -20,7 +20,16 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries</div>
+                                <div class="title">ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</div>
+                                <div class="date">1 Jan 2027</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</div>
                                 <div class="date">31 Dec 2026</div>
                             </div>
                         </div>
@@ -29,7 +38,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts</div>
+                                <div class="title">GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</div>
                                 <div class="date">31 Dec 2026</div>
                             </div>
                         </div>
@@ -38,7 +47,7 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure</div>
+                                <div class="title">Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</div>
                                 <div class="date">31 Dec 2026</div>
                             </div>
                         </div>
@@ -47,8 +56,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds</div>
-                                <div class="date">30 Dec 2026</div>
+                                <div class="title">CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</div>
+                                <div class="date">31 Dec 2026</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -56,17 +65,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls</div>
-                                <div class="date">30 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions</div>
-                                <div class="date">30 Dec 2026</div>
+                                <div class="title">Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices</div>
+                                <div class="date">31 Dec 2026</div>
                             </div>
                         </div>
                     </section>
