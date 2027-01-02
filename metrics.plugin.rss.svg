@@ -20,7 +20,16 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories</div>
+                                <div class="title">New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction</div>
+                                <div class="date">2 Jan 2027</div>
+                            </div>
+                        </div>
+                        <div class="field rss">
+                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
+                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
+                            </svg>
+                            <div class="infos">
+                                <div class="title">AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count</div>
                                 <div class="date">1 Jan 2027</div>
                             </div>
                         </div>
@@ -29,8 +38,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks</div>
-                                <div class="date">31 Dec 2026</div>
+                                <div class="title">ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates</div>
+                                <div class="date">1 Jan 2027</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -38,8 +47,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions</div>
-                                <div class="date">31 Dec 2026</div>
+                                <div class="title">Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years</div>
+                                <div class="date">1 Jan 2027</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -47,8 +56,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft</div>
-                                <div class="date">31 Dec 2026</div>
+                                <div class="title">Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets</div>
+                                <div class="date">1 Jan 2027</div>
                             </div>
                         </div>
                         <div class="field rss">
@@ -56,17 +65,8 @@
                                 <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                             </svg>
                             <div class="infos">
-                                <div class="title">CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut</div>
-                                <div class="date">31 Dec 2026</div>
-                            </div>
-                        </div>
-                        <div class="field rss">
-                            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                                <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
-                            </svg>
-                            <div class="infos">
-                                <div class="title">Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices</div>
-                                <div class="date">31 Dec 2026</div>
+                                <div class="title">Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens</div>
+                                <div class="date">1 Jan 2027</div>
                             </div>
                         </div>
                     </section>
